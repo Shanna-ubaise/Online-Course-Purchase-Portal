@@ -1,0 +1,26 @@
+meta {
+  name: add to cart
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://127.0.0.1:8000/cart/add/
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYzMDM0NzU0LCJpYXQiOjE3NjMwMzExNTQsImp0aSI6ImUwOTYyZGU4ZmEyMTQ2Mzg5Yzk4NjY1MTg0Y2E1MGU5IiwidXNlcl9pZCI6IjMifQ.rNfGml59WE1vbux7EvJU7XUG2MXYNZKX7Ps6F7k0lVw
+}
+
+body:json {
+  {
+    "course_id": 1
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
